@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ChicChinChinese — Learn Chinese with Confidence</title>
+  <meta name="description" content="HSK1–6, HSKK, Chinese for Business & Travel for Thai learners. Start your free placement test today." />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <meta property="og:title" content="ChicChinChinese — Learn Chinese with Confidence" />
+  <meta property="og:description" content="HSK1–6, HSKK, Business & Travel Chinese for Thai learners." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://www.chichinchinese.com/" />
+  <meta name="theme-color" content="#6b0f1a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🀄</text></svg>">
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <main class="wrap">
+    <header class="hero">
+      <div class="logo">CC</div>
+      <h1>ChicChinChinese</h1>
+      <p class="tagline">HSK 1–6 · HSKK · Business · Travel — for Thai learners</p>
+      <p class="proof">
+        <span>Trusted by 5,000+ Thai learners</span> · <span>7+ years teaching</span>
+      </p>
+    </header>
+
+    <section class="links">
+      <!-- Replace href targets with your real URLs -->
+      <a class="btn primary" href="https://line.me/R/ti/p/@" target="_blank" rel="noopener">Add LINE &nbsp;→</a>
+      <a class="btn" href="mailto:chicchinchinese@gmail.com">Email Us</a>
+      <a class="btn" href="https://cal.com/" target="_blank" rel="noopener">Book Trial Class</a>
+      <a class="btn" href="https://instagram.com/chicchinchinese" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn" href="https://tiktok.com/@chicchinchinese" target="_blank" rel="noopener">TikTok</a>
+      <a class="btn outline" href="/app" rel="noopener">Open Web App (HSK/HSKK)</a>
+    </section>
+
+    <section class="panel">
+      <h2>Why learn with us?</h2>
+      <ul>
+        <li>Thai-first explanations, Chinese accuracy</li>
+        <li>Clear roadmaps to HSK1–6 and HSKK</li>
+        <li>Business and travel modules you’ll actually use</li>
+      </ul>
+    </section>
+
+    <footer class="foot">
+      <div>© <span id="y"></span> ChicChinChinese</div>
+      <div><a href="mailto:chicchinchinese@gmail.com">chicchinchinese@gmail.com</a></div>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
